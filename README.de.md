@@ -100,7 +100,9 @@ Quantized Local Superintelligence: selbst gehosteter KI-Assistent, der komplett 
 
 #### [holomem](https://github.com/StefanRohringer/holomem)
 
-Zero-GPU-Hyperdimensional-Memory (VSA/HDC) für KI-Agenten in reinem Python + NumPy: 1,25 KB große holografische Episoden, `O(1)`-Vergessen, Analogien ohne LLM, interaktiver HTML-Visualizer, Embedding-Adapter (Ollama/OpenAI) und einsatzbereiter MCP-Server (`v0.2.0`, MIT).
+Zero-GPU-Hyperdimensional-Memory (VSA/HDC) für KI-Agenten in reinem Python + NumPy: 1,25 KB große holografische Episoden, `O(1)`-Vergessen, Analogien ohne LLM, interaktiver HTML-Visualizer, Embedding-Adapter (Ollama/OpenAI) und einsatzbereiter MCP-Server (`pip install holomem-vsa`, MIT).
+
+<a href="https://pypi.org/project/holomem-vsa/">📦 PyPI (<code>holomem-vsa</code>)</a>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/MCP-555?style=flat-square" alt="MCP"> <img src="https://img.shields.io/badge/Zero--GPU-555?style=flat-square" alt="Zero-GPU">
 

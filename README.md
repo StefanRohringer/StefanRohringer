@@ -102,7 +102,9 @@ Quantized Local Superintelligence: self-hosted AI assistant running completely o
 
 #### [holomem](https://github.com/StefanRohringer/holomem)
 
-Zero-GPU Semantic Hyperdimensional Memory (VSA/HDC) for AI agents in pure Python + NumPy: 1.25 KB packed holographic episodes, `O(1)` surgical forgetting, zero-LLM Kanerva analogies, embedding adapters (Ollama/OpenAI), interactive HTML visualizer, and drop-in MCP server (`v0.2.0`, MIT).
+Zero-GPU Semantic Hyperdimensional Memory (VSA/HDC) for AI agents in pure Python + NumPy: 1.25 KB packed holographic episodes, `O(1)` surgical forgetting, zero-LLM Kanerva analogies, embedding adapters (Ollama/OpenAI), interactive HTML visualizer, and drop-in MCP server (`pip install holomem-vsa`, MIT).
+
+<a href="https://pypi.org/project/holomem-vsa/">📦 PyPI (<code>holomem-vsa</code>)</a>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/MCP-555?style=flat-square" alt="MCP"> <img src="https://img.shields.io/badge/Zero--GPU-555?style=flat-square" alt="Zero-GPU">
 
