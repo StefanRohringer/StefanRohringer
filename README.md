@@ -96,7 +96,7 @@ Soft 3D-printed gripper fingers with a 3D magnetic sense of touch for the Seeed 
 
 #### [QuLSI](https://github.com/StefanRohringer/QuLSI)
 
-Quantized Local Superintelligence: self-hosted AI assistant running completely on your own hardware — local LLM, voice, cameras, memory, mail, calendar, and smart home with isolated Docker zones, manifest-enforced egress proxy, and Ed25519-signed connectors. ([English overview](https://github.com/StefanRohringer/QuLSI/blob/main/README.en.md))
+Quantized Local Superintelligence: self-hosted AI assistant running completely on your own hardware — local LLM, voice, cameras, memory, mail, calendar, and smart home with isolated Docker zones, manifest-enforced egress proxy, and Ed25519-signed connectors.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Local%20LLM-555?style=flat-square" alt="Local LLM"> <img src="https://img.shields.io/badge/Self--Hosted-555?style=flat-square" alt="Self-Hosted">
 
@@ -159,7 +159,7 @@ Standalone Linux X11 desktop control packaged as an MCP server, CLI, and Antigra
 
 #### [binaer-experiment](https://github.com/StefanRohringer/binaer-experiment)
 
-Can an LLM write executable programs directly as raw x86-64 ELF64 machine code? Test bench and results compared with compiled C (Claude Opus 5.5, Opus 4.8, and 1-bit quantized Bonsai 27B). Documentation in German.
+Can an LLM write executable programs directly as raw x86-64 ELF64 machine code? Test bench and results compared with compiled C (Claude Opus 5.5, Opus 4.8, and 1-bit quantized Bonsai 27B). English summary in README; full logs & details in German.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Machine%20Code-555?style=flat-square" alt="Machine Code">
 

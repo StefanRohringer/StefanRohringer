@@ -94,7 +94,7 @@ Greiferfinger mit Tastsinn für den Seeed reBot DevArm: Jeder Finger trägt zwei
 
 #### [QuLSI](https://github.com/StefanRohringer/QuLSI)
 
-Quantized Local Superintelligence: selbst gehosteter KI-Assistent, der komplett auf eigener Hardware läuft. Lokales LLM, Sprache, Kameras, Gedächtnis, Mail, Kalender und Smart Home.
+Quantized Local Superintelligence: selbst gehosteter KI-Assistent, der komplett auf eigener Hardware läuft. Lokales LLM, Sprache, Kameras, Gedächtnis, Mail, Kalender und Smart Home. ([Deutsche Doku](https://github.com/StefanRohringer/QuLSI/blob/main/README.de.md))
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Lokales%20LLM-555?style=flat-square" alt="Lokales LLM">
 
