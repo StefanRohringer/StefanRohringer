@@ -96,6 +96,12 @@ Quantized Local Superintelligence: selbst gehosteter KI-Assistent, der komplett 
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Lokales%20LLM-555?style=flat-square" alt="Lokales LLM">
 
+#### [holomem](https://github.com/StefanRohringer/holomem)
+
+Zero-GPU-Hyperdimensional-Memory (VSA/HDC) für KI-Agenten in reinem Python + NumPy: 1,25 KB große holografische Episoden, `O(1)`-Vergessen, Analogien ohne LLM, interaktiver HTML-Visualizer, Embedding-Adapter (Ollama/OpenAI) und einsatzbereiter MCP-Server (`v0.2.0`, MIT).
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/MCP-555?style=flat-square" alt="MCP"> <img src="https://img.shields.io/badge/Zero--GPU-555?style=flat-square" alt="Zero-GPU">
+
 #### [me-system](https://github.com/StefanRohringer/me-system)
 
 Deterministisches (12×7)+10-Wissensnetz aus technischen Dokumenten. Kein LLM, keine Cloud, läuft auf einem Raspberry Pi.
@@ -130,6 +136,16 @@ Sicherheits-Gateway für KI-Agenten nach dem Prinzip „Das Modell schlägt vor,
 Lokales Vertrauens- und Integritätssystem für KI-Agenten-Skills: signiert, prüft und scannt Skills, bevor sie ausgeführt werden. 100 % offline und deterministisch.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Offline-555?style=flat-square" alt="Offline">
+
+---
+
+### 🖥️ Desktop-Automation & MCP
+
+#### [linux-computer-use](https://github.com/StefanRohringer/linux-computer-use)
+
+Eigenständige Linux-X11-Desktop-Steuerung als MCP-Server, CLI und Antigravity-Plugin: Smooth-Glide-Maussteuerung, Layout-bewusste XKB-Tastatur-Engine für deutsche Umlaute/QWERTZ ohne `xdotool`, Dual-View-Capture mit 1:1-Fovea-Ausschnitt, `(0, 0)`-Not-Aus sowie optionale lokale Platonic-JEPA-Vision (MIT).
+
+<img src="https://img.shields.io/badge/Linux%20X11-555?style=flat-square&logo=linux&logoColor=white" alt="Linux X11"> <img src="https://img.shields.io/badge/MCP-555?style=flat-square" alt="MCP"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Desktop--Automation-555?style=flat-square" alt="Desktop-Automation">
 
 ---
 
